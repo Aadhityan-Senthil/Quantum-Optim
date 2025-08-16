@@ -1,0 +1,60 @@
+# Quantum Computing Frameworks
+qiskit==0.45.1
+qiskit-aer==0.13.0
+qiskit-ibm-runtime==0.17.0
+qiskit-optimization==0.6.0
+pennylane==0.32.0
+pennylane-qiskit==0.32.0
+cirq==1.2.0
+dwave-ocean-sdk==6.5.0
+amazon-braket-sdk==1.66.0
+
+# Machine Learning & AI
+torch==2.1.0
+torchvision==0.16.0
+torch-geometric==2.4.0
+scikit-learn==1.3.0
+numpy==1.24.3
+scipy==1.11.1
+networkx==3.1
+pandas==2.0.3
+
+# Classical Optimization
+cvxpy==1.4.1
+pulp==2.7.0
+ortools==9.7.2996
+gekko==1.0.6
+
+# Visualization & Monitoring
+matplotlib==3.7.2
+plotly==5.15.0
+seaborn==0.12.2
+tensorboard==2.14.0
+wandb==0.15.8
+
+# Production & Deployment
+fastapi==0.103.1
+uvicorn==0.23.2
+pydantic==2.3.0
+redis==4.6.0
+celery==5.3.1
+docker==6.1.3
+kubernetes==27.2.0
+
+# Testing & Quality
+pytest==7.4.0
+pytest-asyncio==0.21.1
+black==23.7.0
+flake8==6.0.0
+mypy==1.5.1
+
+# Configuration & Logging
+pyyaml==6.0.1
+python-dotenv==1.0.0
+structlog==23.1.0
+prometheus-client==0.17.1
+
+# Utilities
+tqdm==4.66.1
+joblib==1.3.2
+psutil==5.9.5
